@@ -1,0 +1,42 @@
+nohup: ignoring input
+Total dataset size: 8 GB
+Created SyntheticDataset/data_000.bin (960.0 MB)
+Created SyntheticDataset/data_001.bin (207.0 MB)
+Created SyntheticDataset/data_002.bin (300.0 MB)
+Created SyntheticDataset/data_003.bin (317.0 MB)
+Created SyntheticDataset/data_004.bin (689.0 MB)
+Created SyntheticDataset/data_005.bin (227.0 MB)
+Created SyntheticDataset/data_006.bin (155.0 MB)
+Created SyntheticDataset/data_007.bin (685.0 MB)
+Created SyntheticDataset/data_008.bin (703.0 MB)
+Created SyntheticDataset/data_009.bin (435.0 MB)
+Created SyntheticDataset/data_010.bin (582.0 MB)
+Created SyntheticDataset/data_011.bin (109.0 MB)
+Created SyntheticDataset/data_012.bin (987.0 MB)
+Created SyntheticDataset/data_013.bin (592.0 MB)
+Created SyntheticDataset/data_014.bin (519.0 MB)
+Created SyntheticDataset/data_015.bin (622.0 MB)
+Created SyntheticDataset/data_016.bin (103.0 MB)
+Dataset created in SyntheticDataset, total size: 8.00 GB
+
+Verifying file sizes with du -h:
+960M	SyntheticDataset/data_000.bin
+207M	SyntheticDataset/data_001.bin
+300M	SyntheticDataset/data_002.bin
+317M	SyntheticDataset/data_003.bin
+689M	SyntheticDataset/data_004.bin
+227M	SyntheticDataset/data_005.bin
+155M	SyntheticDataset/data_006.bin
+685M	SyntheticDataset/data_007.bin
+703M	SyntheticDataset/data_008.bin
+435M	SyntheticDataset/data_009.bin
+582M	SyntheticDataset/data_010.bin
+109M	SyntheticDataset/data_011.bin
+987M	SyntheticDataset/data_012.bin
+592M	SyntheticDataset/data_013.bin
+519M	SyntheticDataset/data_014.bin
+622M	SyntheticDataset/data_015.bin
+103M	SyntheticDataset/data_016.bin
+
+Total size on disk:
+8.0G	SyntheticDataset

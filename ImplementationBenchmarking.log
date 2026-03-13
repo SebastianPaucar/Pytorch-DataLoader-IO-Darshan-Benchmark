@@ -1,0 +1,86 @@
+nohup: ignoring input
+
+Dataset structure
+
+data_000.bin
+  size: 960.0 MB
+  samples: 960
+
+data_001.bin
+  size: 207.0 MB
+  samples: 207
+
+data_002.bin
+  size: 300.0 MB
+  samples: 300
+
+data_003.bin
+  size: 317.0 MB
+  samples: 317
+
+data_004.bin
+  size: 689.0 MB
+  samples: 689
+
+data_005.bin
+  size: 227.0 MB
+  samples: 227
+
+data_006.bin
+  size: 155.0 MB
+  samples: 155
+
+data_007.bin
+  size: 685.0 MB
+  samples: 685
+
+data_008.bin
+  size: 703.0 MB
+  samples: 703
+
+data_009.bin
+  size: 435.0 MB
+  samples: 435
+
+data_010.bin
+  size: 582.0 MB
+  samples: 582
+
+data_011.bin
+  size: 109.0 MB
+  samples: 109
+
+data_012.bin
+  size: 987.0 MB
+  samples: 987
+
+data_013.bin
+  size: 592.0 MB
+  samples: 592
+
+data_014.bin
+  size: 519.0 MB
+  samples: 519
+
+data_015.bin
+  size: 622.0 MB
+  samples: 622
+
+data_016.bin
+  size: 103.0 MB
+  samples: 103
+
+Total samples in dataset: 8192
+
+Running warm-up...
+
+ Workers |  Batches |    Samples |   Elapsed(s) |   Throughput(samp/s) |  Scaling E (%)
+-----------------------------------------------------------------------------------------------
+       1 |      128 |       8192 |        99.23 |                82.56 |         100.00
+       2 |      128 |       8192 |        53.66 |               152.68 |          92.47
+       4 |      128 |       8192 |        28.49 |               287.49 |          87.06
+       8 |      128 |       8192 |        18.94 |               432.59 |          65.50
+
+Benchmark results saved to 'BenchmarkingPhaseResults/BenchmarkingPhaseResults.csv'
+
+Plots saved as 'BenchmarkingPhaseResults/BenchmarkingPhaseResults.png'
